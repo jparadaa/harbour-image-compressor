@@ -1,0 +1,29 @@
+# compresor.hbp
+-ocompresor
+
+hbgd.prg
+compresor.prg
+
+-incpath=C:\vcpkg\installed\x64-windows-static\include
+-LC:\vcpkg\installed\x64-windows-static\lib
+
+# Librerías en orden de dependencias
+-llibgd_static
+-lturbojpeg
+-llibpng16
+-ltiff
+-llibwebp
+-llibsharpyuv
+-lfreetype
+-lfontconfig
+-llibexpatMT
+-llzma
+-lzlib
+-lbrotlidec
+-lbrotlicommon
+
+-mt
+-w3
+
+# Pasar flags directamente al compilador C
+-cflag=-D_CRT_SECURE_NO_WARNINGS

@@ -1,0 +1,2 @@
+*.exe  echo *.obj  echo *.lib  echo *.hbx  echo *.o  echo *.a  echo hbmk.hbm 
+*.jpg  echo *.png  echo *.exe 
